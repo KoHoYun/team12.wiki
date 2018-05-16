@@ -1,1 +1,0 @@
-[Simple Merge Program Requirements Specification.docx](https://github.com/KoHoYun/team12/files/2008977/Simple.Merge.Program.Requirements.Specification.docx)
