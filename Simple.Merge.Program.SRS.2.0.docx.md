@@ -1,1 +1,0 @@
-[Simple.Merge.Program.SRS.2.0.docx](https://github.com/KoHoYun/team12/files/2077536/Simple.Merge.Program.SRS.2.0.docx)
