@@ -1,10 +1,10 @@
-ver 1.1_
+ver 1.1
 [Simple Merge Program Requirements Specification.docx](https://github.com/KoHoYun/team12/files/2008977/Simple.Merge.Program.Requirements.Specification.docx) 
 
-ver 1.2_
+ver 1.2
 [Simple.Merge.Program.SRS.1.2.docx](https://github.com/KoHoYun/team12/files/2009132/Simple.Merge.Program.SRS.1.2.docx)
 
-ver 1.3_
+ver 1.3
 [Simple.Merge.Program.SRS.1.3.pdf](https://github.com/KoHoYun/team12/files/2013733/Simple.Merge.Program.SRS.1.3.pdf)
 
 ver 2.0
